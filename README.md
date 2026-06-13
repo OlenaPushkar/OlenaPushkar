@@ -73,6 +73,14 @@ Tools: Python, Pandas, Jupyter Notebook
 * Improve business analytics skills
 * Develop expertise in SQL and BigQuery
 
+## Portfolio
+
+📊 Tableau Public:
+https://public.tableau.com/app/profile/olena.pushkar/viz/GA4E-commerceFunnel/Dashboard1
+
+💻 GitHub:
+https://github.com/OlenaPushkar
+
 
 ## Contact
 
